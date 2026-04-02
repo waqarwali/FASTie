@@ -1,0 +1,366 @@
+Teacher Name,Day,Time Slot,Subject,Location
+Abdul Basit,Monday,8:00-9:20,Expository Writing[2hrs],Room 8
+Abdul Basit,Monday,9:30-10:50,Expository Writing[2hrs],Room 8
+Abdul Basit,Monday,11:00-12:20,Expository Writing[2hrs],Room 8
+Abdul Basit,Monday,3:30-4:50,Expository Writing[2hrs],Room 4
+Abdul Basit,Tuesday,8:00-9:20,Expository Writing[2hrs],Room 1
+Abdul Basit,Tuesday,9:30-10:50,Expository Writing[2hrs],Room 1
+Abdul Basit,Wednesday,8:00-9:20,Expository Writing - Lab,CALL Lab
+Abdul Basit,Wednesday,9:30-10:50,Expository Writing - Lab,CALL LAB
+Alamgeer Khan,Thursday,8:00-9:20,Sociology[2hrs],Room 9
+Alamgeer Khan,Thursday,9:30-10:50,Sociology[2hrs],Room 9
+Alamgeer Khan,Thursday,3:30-4:50,Sociology[2hrs],Room 8
+Ali Sayyed,Monday,9:30-10:50,Parallel and Distributed Computing,Room 2
+Ali Sayyed,Monday,11:00-12:20,Parallel and Distributed Computing,Room 2
+Ali Sayyed,Monday,2:05-3:25,Parallel and Distributed Computing,Room 2
+Ali Sayyed,Tuesday,8:00-9:20,Parallel and Distributed Computing,Room 4
+Ali Sayyed,Tuesday,9:30-10:50,Parallel and Distributed Computing,Room 4
+Ali Sayyed,Tuesday,11:00-12:20,Information Security,Room 3
+Ali Sayyed,Tuesday,12:30-1:50,Parallel and Distributed Computing,Room 2
+Ali Sayyed,Thursday,9:30-10:50,Information Security,Room 2
+Ali Sayyed,Friday,11:00-12:20,Statistical and Mathematical Methods for DS,Room 3
+Ali Sayyed,Friday,12:30-1:50,Statistical and Mathematical Methods for DS,Room 3
+Anum Rashad,Tuesday,9:30-10:50,Digital Logic Design - Lab,Digital Logic Design Lab
+Anum Rashad,Tuesday,11:00-12:20,Digital Logic Design - Lab,Digital Logic Design Lab
+Anum Rashad,Thursday,9:30-10:50,Digital Logic Design - Lab,Digital Logic Design Lab
+Anum Rashad,Thursday,11:00-12:20,Digital Logic Design - Lab,Digital Logic Design Lab
+Anum Rashad,Thursday,2:05-3:25,Language - Lab,Hassan Abidi Lab
+Anum Rashad,Thursday,3:30-4:50,Language - Lab,Hassan Abidi Lab
+Anum Rashad,Friday,9:30-10:50,Digital Logic Design - Lab,Digital Logic Design Lab
+Anum Rashad,Friday,11:00-12:20,Digital Logic Design - Lab,Digital Logic Design Lab
+Askar Ali,Monday,2:05-3:25,Linear Algebra,Room 3
+Askar Ali,Tuesday,12:30-1:50,Operations Research,Room 5
+Askar Ali,Tuesday,2:05-3:25,Multivariable Calculus,Room 6
+Askar Ali,Tuesday,3:30-4:50,Multivariable Calculus,Room 1
+Askar Ali,Wednesday,2:05-3:25,Multivariable Calculus,Room 2
+Askar Ali,Wednesday,3:30-4:50,Differential Equations,Room 6
+Askar Ali,Thursday,11:00-12:20,Multivariable Calculus,Room 4
+Askar Ali,Thursday,12:30-1:50,Operations Research,Room 9
+Askar Ali,Thursday,2:05-3:25,Differential Equations,Room 2
+Askar Ali,Friday,8:00-9:20,Linear Algebra,Room 4
+Bilal Khan,Monday,3:30-4:50,Object Oriented Programming,Room 8
+Bilal Khan,Tuesday,2:05-3:25,Object Oriented Programming,Room 12
+Bilal Khan,Thursday,2:05-3:25,Object Oriented Programming,Room 8
+Bilal Khan,Thursday,3:30-4:50,Object Oriented Programming,Room 2
+Bilal Khan,Friday,2:05-3:25,Object Oriented Programming,Room 2
+Bilal Khan,Friday,3:30-4:50,Object Oriented Programming,Room 3
+Fazle Basit,Monday,11:00-12:20,Advanced Analysis of Algorithms,Room 10
+Fazle Basit,Tuesday,2:05-3:25,Applied Programming,Room 10
+Fazle Basit,Tuesday,3:30-4:50,Applied Programming,Room 10
+Fazle Basit,Friday,2:05-3:25,Advanced Analysis of Algorithms,Room 10
+Hafeez Anwar,Tuesday,9:30-10:50,Digital Image Processing,Room 9
+Hafeez Anwar,Tuesday,11:00-12:20,Medical Image Processing,Location in Slot
+Hafeez Anwar,Wednesday,9:30-10:50,Fundamentals of Computer Vision,Room 5
+Hafeez Anwar,Wednesday,2:05-3:25,Applied Machine Learning,Room 3
+Hafeez Anwar,Thursday,11:00-12:20,Applied Machine Learning,Room 3
+Hafeez Anwar,Thursday,12:30-1:50,Fundamentals of Computer Vision,Room 1
+Hafeez Anwar,Thursday,2:05-3:25,Machine Learning for Data Science,Room 9
+Hafeez Anwar,Thursday,3:30-4:50,Machine Learning for Data Science,Room 9
+Hafeezur Rehman,Tuesday,11:00-12:20,Multivariable Calculus,Room 8
+Hafeezur Rehman,Tuesday,12:30-1:50,Multivariable Calculus,Room 4
+Hafeezur Rehman,Wednesday,2:05-3:25,Multivariable Calculus,Room 4
+Hafeezur Rehman,Wednesday,3:30-4:50,Probability and Statistics,Room 3
+Hafeezur Rehman,Thursday,8:00-9:20,Linear Algebra,Room 5
+Hafeezur Rehman,Thursday,2:05-3:25,Probability and Statistics,Room 5
+Hafeezur Rehman,Thursday,3:30-4:50,Multivariable Calculus,Room 4
+Hafeezur Rehman,Friday,3:30-4:50,Linear Algebra,Room 6
+Hafsa,Tuesday,11:00-12:20,Probability and Statistics,Room 5
+Hafsa,Tuesday,2:05-3:25,Probability and Statistics,Room 8
+Hafsa,Tuesday,3:30-4:50,Probability and Statistics,PC LAB
+Hafsa,Wednesday,3:30-4:50,Probability and Statistics,Room 4
+Hafsa,Thursday,12:30-1:50,Probability and Statistics,Room 2
+Hafsa,Thursday,3:30-4:50,Probability and Statistics,Room 6
+Hamza Raziq,Tuesday,11:00-12:20,Data Structures - Lab,Rafaqat Lab
+Hamza Raziq,Tuesday,12:30-1:50,Data Structures - Lab,Rafaqat Lab
+Hamza Raziq,Tuesday,2:05-3:25,Data Structures - Lab,Rafaqat Lab
+Hamza Raziq,Tuesday,3:30-4:50,Data Structures - Lab,Rafaqat Lab
+Hamza Raziq,Friday,2:05-3:25,Data Structures - Lab,PC LAB
+Hamza Raziq,Friday,3:30-4:50,Data Structures - Lab,PC LAB
+Haroon Zafar,Tuesday,9:30-10:50,Software Design and Architecture,Room 6
+Haroon Zafar,Wednesday,9:30-10:50,Software Re-Engineering,Room 2
+Haroon Zafar,Wednesday,11:00-12:20,Final Year Project – I,Room 1
+Haroon Zafar,Wednesday,12:30-1:50,Final Year Project – II,Room 2
+Haroon Zafar,Wednesday,3:30-4:50,Software Design and Architecture,Room 2
+Haroon Zafar,Friday,11:00-12:20,Software Re-Engineering,Room 1
+Iqra Rehman,Wednesday,2:05-3:25,Database Systems - Lab,PC LAB
+Iqra Rehman,Wednesday,3:30-4:50,Database Systems - Lab,PC LAB
+Iqra Rehman,Thursday,11:00-12:20,Database Systems - Lab,Khyber Lab
+Iqra Rehman,Thursday,12:30-1:50,Database Systems - Lab,Khyber Lab
+Iqra Rehman,Friday,8:00-9:20,Database Systems - Lab,Khyber Lab
+Iqra Rehman,Friday,9:30-10:50,Database Systems - Lab,Khyber Lab
+Iqra Rehman,Friday,11:00-12:20,Object Oriented Programming - Lab,PC LAB
+Iqra Rehman,Friday,12:30-1:50,Object Oriented Programming - Lab,PC LAB
+Kashif Javed,Tuesday,8:00-9:20,Digital Logic Design - Lab,Embeded Systems Lab
+Kashif Javed,Tuesday,9:30-10:50,Digital Logic Design - Lab,Embeded Systems Lab
+Kashif Javed,Tuesday,11:00-12:20,Digital Logic Design - Lab,Embeded Systems Lab
+Kashif Javed,Tuesday,12:30-1:50,Digital Logic Design - Lab,Embeded Systems Lab
+Kashif Javed,Wednesday,2:05-3:25,Digital Logic Design - Lab,Digital Logic Design Lab
+Kashif Javed,Wednesday,3:30-4:50,Digital Logic Design - Lab,Digital Logic Design Lab
+Kashif Javed,Thursday,9:30-10:50,Feedback Control System - Lab,Contro System Lab
+Kashif Javed,Thursday,11:00-12:20,Feedback Control System - Lab,Contro System Lab
+Kashif Javed,Thursday,12:30-1:50,Digital Logic Design - Lab,Digital Logic Design Lab
+Kashif Javed,Thursday,2:05-3:25,Digital Logic Design - Lab,Digital Logic Design Lab
+M Amin,Monday,9:30-10:50,Operating Systems,Room 5
+M Amin,Monday,11:00-12:20,Operating Systems,Room 5
+M Amin,Tuesday,11:00-12:20,Operating Systems,Khyber Lab
+M Amin,Tuesday,12:30-1:50,Operating Systems,Khyber Lab
+M Amin,Wednesday,8:00-9:20,Python,Room 1
+M Amin,Wednesday,9:30-10:50,Data Science Tools and Techniques,Room 2
+M Anwar,Monday,11:00-12:20,Islamic Studies/Ethics[2hrs],Room 12
+M Anwar,Monday,12:30-1:50,Islamic Studies/Ethics[2hrs],Room 11
+M Anwar,Monday,2:05-3:25,Islamic Studies/Ethics[2hrs],Room 11
+M Anwar,Tuesday,3:30-4:50,Islamic Studies/Ethics[2hrs],Room 9
+Asif Khan,Monday,11:00-12:20,Applied Thermodynamics,Room 4
+Asif Khan,Monday,2:05-3:25,Digital Logic Design,Room 4
+Asif Khan,Tuesday,11:00-12:20,Digital Logic Design,Room 1
+Asif Khan,Tuesday,2:05-3:25,Applied Thermodynamics,Room 2
+Asif Khan,Tuesday,3:30-4:50,Digital Logic Design,Room 6
+Asif Khan,Wednesday,9:30-10:50,Digital Logic Design,Room 1
+Asif Khan,Wednesday,3:30-4:50,Digital Logic Design,Room 9
+Asif Khan,Thursday,9:30-10:50,Digital Logic Design,Room 6
+M Qasim,Tuesday,9:30-10:50,Computer Networks - Lab,Hassan Abidi Lab
+M Qasim,Tuesday,11:00-12:20,Computer Networks - Lab,Hassan Abidi Lab
+M Qasim,Tuesday,2:05-3:25,Object Oriented Programming - Lab,Khyber Lab
+M Qasim,Tuesday,3:30-4:50,Object Oriented Programming - Lab,Khyber Lab
+M Qasim,Thursday,11:00-12:20,Computer Networks - Lab,PC LAB
+M Qasim,Thursday,12:30-1:50,Computer Networks - Lab,PC LAB
+M Qasim,Friday,8:00-9:20,Computer Networks - Lab,Hassan Abidi Lab
+M Qasim,Friday,9:30-10:50,Computer Networks - Lab,Hassan Abidi Lab
+Saad Khan,Tuesday,8:00-9:20,Programming Fundamentals - Lab,Khyber Lab
+Saad Khan,Tuesday,9:30-10:50,Programming Fundamentals - Lab,Khyber Lab
+Saad Khan,Wednesday,2:05-3:25,Programming Fundamentals - Lab,Khyber Lab
+Saad Khan,Wednesday,3:30-4:50,Programming Fundamentals - Lab,Khyber Lab
+Saad Khan,Thursday,2:05-3:25,Programming Fundamentals - Lab,PC LAB
+Saad Khan,Thursday,3:30-4:50,Programming Fundamentals - Lab,PC LAB
+Saad Rashad,Wednesday,2:05-3:25,Object Oriented Programming - Lab,Hassan Abidi Lab
+Saad Rashad,Wednesday,3:30-4:50,Object Oriented Programming - Lab,Hassan Abidi Lab
+Saad Rashad,Thursday,11:00-12:20,Object Oriented Programming - Lab,Hassan Abidi Lab
+Saad Rashad,Thursday,12:30-1:50,Object Oriented Programming - Lab,Hassan Abidi Lab
+Saad Rashad,Thursday,2:05-3:25,Object Oriented Programming - Lab,Khyber Lab
+Saad Rashad,Thursday,3:30-4:50,Object Oriented Programming - Lab,Khyber Lab
+Saad Rashad,Friday,8:00-9:20,Software Design and Architecture - Lab,PC LAB
+Saad Rashad,Friday,9:30-10:50,Software Design and Architecture - Lab,PC LAB
+Saad Rashad,Friday,2:05-3:25,Artificial Intelligence - Lab,Rafaqat Lab
+Saad Rashad,Friday,3:30-4:50,Artificial Intelligence - Lab,Rafaqat Lab
+Saood Sarwar,Monday,11:00-12:20,Software Construction and Development - Lab,Rafaqat Lab
+Saood Sarwar,Monday,12:30-1:50,Software Construction and Development - Lab,Rafaqat Lab
+Saood Sarwar,Tuesday,8:00-9:20,Object Oriented Programming - Lab,Rafaqat Lab
+Saood Sarwar,Tuesday,9:30-10:50,Object Oriented Programming - Lab,Rafaqat Lab
+Saood Sarwar,Wednesday,8:00-9:20,Artificial Intelligence - Lab,Rafaqat Lab
+Saood Sarwar,Wednesday,9:30-10:50,Artificial Intelligence - Lab,Rafaqat Lab
+Saood Sarwar,Friday,8:00-9:20,Artificial Intelligence - Lab,Rafaqat Lab
+Saood Sarwar,Friday,9:30-10:50,Artificial Intelligence - Lab,Rafaqat Lab
+Saood Sarwar,Friday,11:00-12:20,Artificial Intelligence - Lab,Rafaqat Lab
+Saood Sarwar,Friday,12:30-1:50,Artificial Intelligence - Lab,Rafaqat Lab
+Umer Haroon,Monday,8:00-9:20,Web Engineering,Room 2
+Umer Haroon,Monday,9:30-10:50,Fundamentals of Software Engineering,Room 11
+Umer Haroon,Tuesday,11:00-12:20,Web Engineering,Room 4
+Umer Haroon,Tuesday,2:05-3:25,Web Engineering,Room 11
+Umer Haroon,Wednesday,11:00-12:20,Human Computer Interaction,Room 4
+Umer Haroon,Thursday,9:30-10:50,Fundamentals of Software Engineering,Room 4
+Umer Haroon,Thursday,11:00-12:20,Web Engineering,Room 2
+Usman Malik,Wednesday,2:05-3:25,Object Oriented Programming,Room 9
+Usman Malik,Thursday,9:30-10:50,Object Oriented Programming,Room 11
+Usman Malik,Thursday,12:30-1:50,Object Oriented Programming,Room 6
+Usman Malik,Friday,9:30-10:50,Object Oriented Programming,Room 5
+Usman Malik,Friday,2:05-3:25,Object Oriented Programming,Room 3
+Usman Malik,Friday,3:30-4:50,Object Oriented Programming,Room 4
+M Zulqarnain,Monday,8:00-9:20,Data Science,Room 4
+M Zulqarnain,Monday,12:30-1:50,Object Oriented Programming,Room 8
+M Zulqarnain,Monday,3:30-4:50,Data Science,Room 2
+M Zulqarnain,Thursday,12:30-1:50,Object Oriented Programming,Room 4
+M Zulqarnain,Friday,11:00-12:20,Data Science,Room 6
+M Zulqarnain,Friday,12:30-1:50,Data Science,Room 5
+Usman Abbasi,Monday,12:30-1:50,Computer Organization and Assembly Language Lab,PC LAB
+Usman Abbasi,Monday,2:05-3:25,Computer Organization and Assembly Language Lab,PC LAB
+Usman Abbasi,Monday,3:30-4:50,Computer Organization and Assembly Language,Room 6
+Usman Abbasi,Tuesday,8:00-9:20,Computer Organization and Assembly Language,Room 6
+Usman Abbasi,Tuesday,9:30-10:50,Computer Organization and Assembly Language,Room 2
+Usman Abbasi,Wednesday,8:00-9:20,Computer Organization and Assembly Language,Room 2
+Usman Abbasi,Wednesday,2:05-3:25,Electromagnetic Theory,Room 12
+Usman Abbasi,Thursday,8:00-9:20,Computer Organization and Assembly Language Lab,Hassan Abidi Lab
+Usman Abbasi,Thursday,9:30-10:50,Computer Organization and Assembly Language Lab,Hassan Abidi Lab
+Usman Abbasi,Thursday,12:30-1:50,Electromagnetic Theory,Room 11
+Maqsood Khan,Monday,12:30-1:50,Applied Physics,Room 4
+Maqsood Khan,Monday,2:05-3:25,Feedback Control System,Room 6
+Maqsood Khan,Tuesday,12:30-1:50,Digital Logic Design,Room 3
+Maqsood Khan,Tuesday,3:30-4:50,Basic Mechanical Engineering,Machines Lab
+Maqsood Khan,Wednesday,8:00-9:20,Digital Logic Design,Room 5
+Maqsood Khan,Wednesday,2:05-3:25,Basic Mechanical Engineering,Electronics Lab
+Maqsood Khan,Wednesday,3:30-4:50,Digital Logic Design,Room 8
+Maqsood Khan,Thursday,8:00-9:20,Digital Logic Design,Room 2
+Maqsood Khan,Friday,9:30-10:50,Feedback Control System,Room 2
+Maqsood Khan,Friday,11:00-12:20,Applied Physics,Room 2
+Maryam Ali,Monday,8:00-9:20,Expository Writing[2hrs],Room 9
+Maryam Ali,Monday,9:30-10:50,Communication and Presentation Skills[2hrs],Room 9
+Maryam Ali,Monday,11:00-12:20,Expository Writing[2hrs],Room 9
+Maryam Ali,Wednesday,9:30-10:50,Expository Writing[2hrs],PC LAB
+Maryam Ali,Friday,8:00-9:20,Expository Writing[2hrs],Room 9
+Maryam Ali,Friday,9:30-10:50,Expository Writing[2hrs],Room 9
+Muneeb Suhail,Monday,11:00-12:20,Digital Logic Design - Lab,Digital Logic Design Lab
+Muneeb Suhail,Monday,12:30-1:50,Digital Logic Design - Lab,Digital Logic Design Lab
+Muneeb Suhail,Tuesday,12:30-1:50,Power Electronics,Control System Lab
+Muneeb Suhail,Tuesday,2:05-3:25,Digital Logic Design - Lab,Embeded Systems Lab
+Muneeb Suhail,Tuesday,3:30-4:50,Digital Logic Design - Lab,Embeded Systems Lab
+Muneeb Suhail,Wednesday,9:30-10:50,Power Electronics,Control System Lab
+Muneeb Suhail,Wednesday,2:05-3:25,Digital Logic Design - Lab,Embeded Systems Lab
+Muneeb Suhail,Wednesday,3:30-4:50,Digital Logic Design - Lab,Embeded Systems Lab
+Muneeb Suhail,Friday,9:30-10:50,Digital Logic Design - Lab,Embeded Systems Lab
+Muneeb Suhail,Friday,11:00-12:20,Digital Logic Design - Lab,Embeded Systems Lab
+Najmul Hassan,Tuesday,2:05-3:25,Computer Networks,Room 4
+Najmul Hassan,Wednesday,8:00-9:20,Computer Networks,Room 3
+Najmul Hassan,Wednesday,2:05-3:25,Computer Networks,Room 1
+Najmul Hassan,Thursday,8:00-9:20,Computer Networks,Room 8
+Najmul Hassan,Thursday,9:30-10:50,Computer Networks,Room 5
+Najmul Hassan,Thursday,3:30-4:50,Computer Networks,Room 5
+Noreen Shah,Monday,8:00-9:20,Expository Writing - Lab,CALL Lab
+Noreen Shah,Monday,9:30-10:50,Expository Writing - Lab,CALL Lab
+Noreen Shah,Tuesday,8:00-9:20,Communication and Presentation Skills - Lab,Slot Location
+Noreen Shah,Tuesday,9:30-10:50,Expository Writing - Lab,CALL Lab
+Noreen Shah,Friday,8:00-9:20,Expository Writing - Lab,CALL Lab
+Noreen Shah,Friday,9:30-10:50,Expository Writing - Lab,CALL Lab
+Nouman Azam,Monday,9:30-10:50,Advanced Programming,Room 12
+Nouman Azam,Tuesday,11:00-12:20,Software Engineering,Room 2
+Nouman Azam,Wednesday,9:30-10:50,Discrete Structures,Room 3
+Nouman Azam,Thursday,9:30-10:50,Software Engineering,Room 1
+Nouman Azam,Friday,9:30-10:50,Discrete Structures,Room 4
+Nouman Azam,Friday,2:05-3:25,Advanced Programming,Room 6
+Omar Usman,Monday,2:05-3:25,Big Data,Teacher Location
+Omar Usman,Monday,3:30-4:50,Big Data Analytics,PC LAB
+Omar Usman,Tuesday,11:00-12:20,Artificial Neural Networks,Room 11
+Omar Usman,Wednesday,9:30-10:50,Artificial Neural Networks,Room 8
+Omar Usman,Friday,11:00-12:20,Big Data Analytics,Room 4
+Qasim Jan,Monday,8:00-9:20,Design and Analysis of Algorithms,Room 10
+Qasim Jan,Monday,9:30-10:50,Design and Analysis of Algorithms,Room 10
+Qasim Jan,Tuesday,8:00-9:20,Design and Analysis of Algorithms,Room 5
+Qasim Jan,Thursday,9:30-10:50,Design and Analysis of Algorithms,Room 10
+Qasim Jan,Thursday,2:05-3:25,Design and Analysis of Algorithms,Room 3
+Qasim Jan,Friday,11:00-12:20,Design and Analysis of Algorithms,Room 9
+Qasim Jan,Friday,2:05-3:25,Design and Analysis of Algorithms,Room 4
+Qasim Jan,Friday,3:30-4:50,Design and Analysis of Algorithms,Room 9
+Rabia Zia,Monday,8:00-9:20,Entrepreneurship,Room 3
+Rabia Zia,Monday,9:30-10:50,Entrepreneurship,Room 4
+Rabia Zia,Tuesday,8:00-9:20,Entrepreneurship,Room 2
+Rabia Zia,Wednesday,8:00-9:20,Entrepreneurship,Room 4
+Rabia Zia,Wednesday,9:30-10:50,Civics and Community Engagement[2hrs],Hassan Abidi Lab
+Rabia Zia,Thursday,9:30-10:50,Civics and Community Engagement[2hrs],CALL Lab
+Rabia Zia,Thursday,11:00-12:20,Civics and Community Engagement[2hrs],CALL Lab
+Rabia Zia,Thursday,3:30-4:50,Civics and Community Engagement[2hrs],Room 1
+Saad Ahmad,Saturday,8:00-9:20,Operating Systems - Lab,PC LAB
+Saad Ahmad,Saturday,9:30-10:50,Operating Systems - Lab,PC LAB
+Saad Ahmad,Saturday,11:00-12:20,Object Oriented Programming - Lab,PC LAB
+Saad Ahmad,Saturday,12:30-1:50,Object Oriented Programming - Lab,PC LAB
+Saad Ahmad,Saturday,2:05-3:25,Operating Systems - Lab,PC LAB
+Saad Ahmad,Saturday,3:30-4:50,Operating Systems - Lab,PC LAB
+Sami Ullah,Monday,12:30-1:50,Fundamentals of Accounting[2hrs],Room 9
+Sami Ullah,Monday,2:05-3:25,Fundamentals of Accounting[2hrs],Room 9
+Sami Ullah,Monday,3:30-4:50,Civics and Community Engagement[2hrs],Room 9
+Sami Ullah,Tuesday,3:30-4:50,Fundamentals of Accounting[2hrs],Room 12
+Sami Ullah,Wednesday,3:30-4:50,Fundamentals of Accounting[2hrs],Room 5
+Sami Ullah,Thursday,3:30-4:50,Fundamentals of Accounting[2hrs],Room 3
+Samin Ahmed,Monday,11:00-12:20,Data Structures,Room 11
+Samin Ahmed,Tuesday,12:30-1:50,Data Structures,Room 11
+Samin Ahmed,Wednesday,2:05-3:25,Data Structures,Room 10
+Samin Ahmed,Thursday,8:00-9:20,Data Structures,Room 11
+Samin Ahmed,Thursday,9:30-10:50,Data Structures,Room 12
+Samin Ahmed,Thursday,11:00-12:20,Data Structures,Room 11
+Sanaa Jeehan,Monday,11:00-12:20,Database Systems,Room 1
+Sanaa Jeehan,Tuesday,12:30-1:50,Database Systems,Room 10
+Sanaa Jeehan,Tuesday,2:05-3:25,Quantum Computing,Room 5
+Sanaa Jeehan,Tuesday,3:30-4:50,Quantum Computing,Room 5
+Sanaa Jeehan,Wednesday,9:30-10:50,Database Systems,Room 12
+Sanaa Jeehan,Wednesday,11:00-12:20,Graph Theory,Room 3
+Sanaa Jeehan,Friday,9:30-10:50,Database Systems,Room 3
+Sara Rehmat,Monday,12:30-1:50,Reinforcement Learning,Room 3
+Sara Rehmat,Monday,3:30-4:50,Programming Fundamentals,Room 1
+Sara Rehmat,Thursday,8:00-9:20,Reinforcement Learning,Room 10
+Sara Rehmat,Thursday,12:30-1:50,Programming Fundamentals,Room 3
+Sara Rehmat,Friday,2:05-3:25,Programming Fundamentals,Room 1
+Sara Rehmat,Friday,3:30-4:50,Programming Fundamentals,Room 1
+Shahzad Hassan,Monday,8:00-9:20,Expository Writing - Lab,Room 1
+Shahzad Hassan,Monday,9:30-10:50,Expository Writing - Lab,Room 1
+Shahzad Hassan,Monday,2:05-3:25,Expository Writing - Lab,CALL Lab
+Shahzad Hassan,Monday,3:30-4:50,Expository Writing - Lab,CALL Lab
+Shahzad Hassan,Tuesday,11:00-12:20,Expository Writing - Lab,CALL Lab
+Shahzad Hassan,Tuesday,12:30-1:50,Expository Writing - Lab,CALL Lab
+Shahzad Hassan,Friday,11:00-12:20,Expository Writing - Lab,CALL Lab
+Shahzad Hassan,Friday,12:30-1:50,Expository Writing - Lab,CALL Lab
+Shahzeb Khan,Tuesday,2:05-3:25,Artificial Intelligence,Room 9
+Shahzeb Khan,Tuesday,3:30-4:50,Artificial Intelligence,Room 2
+Shahzeb Khan,Wednesday,2:05-3:25,Artificial Intelligence,Room 6
+Shahzeb Khan,Thursday,9:30-10:50,Artificial Intelligence,Room 8
+Shahzeb Khan,Thursday,11:00-12:20,Artificial Intelligence,Room 5
+Shahzeb Khan,Thursday,12:30-1:50,Artificial Intelligence,Rafaqat Lab
+Shamsul Arifeen,Monday,11:00-12:20,Calculus and Analytical Geometry,Room 3
+Shamsul Arifeen,Tuesday,3:30-4:50,Multivariable Calculus,Room 8
+Shamsul Arifeen,Thursday,8:00-9:20,Multivariable Calculus,Room 3
+Shamsul Arifeen,Thursday,11:00-12:20,Multivariable Calculus,Room 12
+Shamsul Arifeen,Thursday,12:30-1:50,Multivariable Calculus,Room 8
+Shamsul Arifeen,Friday,8:00-9:20,Multivariable Calculus,Room 2
+Shamsul Arifeen,Friday,11:00-12:20,Multivariable Calculus,Room 8
+Shamsul Arifeen,Friday,12:30-1:50,Calculus and Analytical Geometry,Room 2
+Shoaib Khan,Tuesday,9:30-10:50,Database Systems,Room 3
+Shoaib Khan,Tuesday,2:05-3:25,Database Systems,Room 3
+Shoaib Khan,Tuesday,3:30-4:50,Database Systems,Room 3
+Shoaib Khan,Wednesday,8:00-9:20,Database Systems,Room 6
+Shoaib Khan,Wednesday,2:05-3:25,Database Systems,Room 5
+Shoaib Khan,Wednesday,3:30-4:50,Database Systems,Room 1
+Suleman Mir,Monday,2:05-3:25,Digital Logic Design,Room 1
+Suleman Mir,Monday,3:30-4:50,Engineering Economics,Room 3
+Suleman Mir,Tuesday,12:30-1:50,Digital Logic Design,Room 1
+Suleman Mir,Tuesday,2:05-3:25,Digital Logic Design,Room 1
+Suleman Mir,Tuesday,3:30-4:50,Engineering Economics,Room 11
+Suleman Mir,Wednesday,11:00-12:20,Final Year Project – II,Room 5
+Suleman Mir,Wednesday,3:30-4:50,Digital Logic Design,Room 2
+Suleman Mir,Thursday,8:00-9:20,Digital Logic Design,Room 4
+Suleman Mir,Thursday,2:05-3:25,Digital Logic Design,Room 6
+Syed Ammar,Monday,8:00-9:20,Islamic Studies/Ethics[2hrs],Room 6
+Syed Ammar,Monday,9:30-10:50,Islamic Studies/Ethics[2hrs],Room 6
+Syed Ammar,Monday,2:05-3:25,Islamic Studies/Ethics[2hrs],Room 5
+Syed Ammar,Monday,3:30-4:50,Islamic Studies/Ethics,Location in Slot
+Syed Ammar,Friday,2:05-3:25,Islamic Studies/Ethics[2hrs],Room 5
+Ubaidur Rehman,Monday,11:00-12:20,Sociology[2hrs],Room 6
+Ubaidur Rehman,Monday,12:30-1:50,Sociology[2hrs],Room 6
+Ubaidur Rehman,Wednesday,9:30-10:50,Sociology[2hrs],Room 9
+Usama Musharaf,Thursday,8:00-9:20,Software Engineering,Room 1
+Usama Musharaf,Thursday,11:00-12:20,Software Engineering,Room 1
+Usama Musharaf,Thursday,2:05-3:25,Cloud Computing,Room 1
+Usama Musharaf,Friday,9:30-10:50,Software Engineering,Room 1
+Usama Musharaf,Friday,11:00-12:20,Software Engineering,Room 1
+Usama Musharaf,Friday,3:30-4:50,Cloud Computing,Room 2
+Usman Wajid,Monday,12:30-1:50,Compiler Construction,Room 2
+Usman Wajid,Tuesday,9:30-10:50,Compiler Construction,PC LAB
+Usman Wajid,Wednesday,9:30-10:50,Compiler Construction,Room 6
+Usman Wajid,Wednesday,2:05-3:25,Compiler Construction,Room 11
+Usman Wajid,Thursday,11:00-12:20,Compiler Construction,Room 10
+Usman Wajid,Thursday,12:30-1:50,Compiler Construction,Room 10
+Waqas Ali,Monday,9:30-10:50,Applied Artificial Intelligence,Room 3
+Waqas Ali,Wednesday,9:30-10:50,Artificial Intelligence,Room 11
+Waqas Ali,Wednesday,2:05-3:25,Applied Artificial Intelligence,Room 8
+Waqas Ali,Thursday,9:30-10:50,Applied Artificial Intelligence,Room 3
+Waqas Ali,Thursday,12:30-1:50,Artificial Intelligence,Room 5
+Waqas Ali,Thursday,2:05-3:25,Applied Artificial Intelligence,Room 4
+Waseem Ullah,Monday,11:00-12:20,Digital Logic Design - Lab,Embeded Systems Lab
+Waseem Ullah,Monday,12:30-1:50,Digital Logic Design - Lab,Embeded Systems Lab
+Waseem Ullah,Tuesday,9:30-10:50,Power Electronics - Lab,Power Electronics Lab
+Waseem Ullah,Tuesday,11:00-12:20,Power Electronics - Lab,Power Electronics Lab
+Waseem Ullah,Tuesday,12:30-1:50,Digital Logic Design - Lab,Digital Logic Design Lab
+Waseem Ullah,Tuesday,2:05-3:25,Digital Logic Design - Lab,Digital Logic Design Lab
+Waseem Ullah,Wednesday,8:00-9:20,Digital Logic Design - Lab,Embeded Systems Lab
+Waseem Ullah,Wednesday,9:30-10:50,Digital Logic Design - Lab,Embeded Systems Lab
+Waseem Ullah,Thursday,9:30-10:50,Digital Logic Design - Lab,Embeded Systems Lab
+Waseem Ullah,Thursday,11:00-12:20,Digital Logic Design - Lab,Embeded Systems Lab
+Waseem Ullah,Thursday,12:30-1:50,Digital Logic Design - Lab,Embeded Systems Lab
+Waseem Ullah,Thursday,2:05-3:25,Digital Logic Design - Lab,Embeded Systems Lab
+Yasir Arfat,Monday,11:00-12:20,Database Systems - Lab,Hassan Abidi Lab
+Yasir Arfat,Monday,12:30-1:50,Database Systems - Lab,Hassan Abidi Lab
+Yasir Arfat,Monday,2:05-3:25,Database Systems - Lab,Rafaqat Lab
+Yasir Arfat,Monday,3:30-4:50,Database Systems - Lab,Rafaqat Lab
+Yasir Arfat,Friday,2:05-3:25,Database Systems - Lab,Khyber Lab
+Yasir Arfat,Friday,3:30-4:50,Database Systems - Lab,Khyber Lab
+Zakria Bacha,Monday,11:00-12:20,Web Engineering - Lab,Khyber Lab
+Zakria Bacha,Monday,12:30-1:50,Web Engineering - Lab,Khyber Lab
+Zakria Bacha,Monday,2:05-3:25,Web Engineering - Lab,Hassan Abidi Lab
+Zakria Bacha,Monday,3:30-4:50,Web Engineering - Lab,Hassan Abidi Lab
+Zakria Bacha,Friday,11:00-12:20,Object Oriented Programming - Lab,Hassan Abidi Lab
+Zakria Bacha,Friday,12:30-1:50,Object Oriented Programming - Lab,Hassan Abidi Lab

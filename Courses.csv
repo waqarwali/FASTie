@@ -1,0 +1,83 @@
+Course Name,Short Form,Course Code,Credit Hour
+Expository Writing,Expo ,SS1014,2
+Expository Writing  Lab,Expo LAB ,SL1014,1
+Sociology,SOC  ,SS2018,2
+Parallel and Distributed Computing Parallel and Distributed Computing,PDC  ,CS3006,3
+Information Security,IS  ,CS3002,3
+Statistical and Mathematical Methods for DS,SMDS  ,DS5003,3
+Statistical and Mathematical Methods for DS,SMDS  ,CS6033,3
+Digital Logic Design  Lab,DLD LAB,EL1005,1
+Computer Organization and Assembly Language  Lab,COAL LAB  ,EL2003,1
+Linear Algebra,LA  ,MT1004,3
+Operations Research,OR  ,MT4031,3
+Multivariable Calculus,MVC  ,MT1008,3
+Differential Equations,DE  ,MT1006,3
+Object Oriented Programming,OOP  ,CS1004,3
+Advanced Analysis of Algorithms,AAA  ,CS5005,3
+Applied Programming,AP  ,CS4002,3
+Digital Image Processing,DIP  ,CS4055,3
+Medical Image Processing,MIP  ,CS6007,3
+Fundamentals of Computer Vision,FCV  ,CS4059,3
+Applied Machine Learning,AML  ,CS4104,3
+Machine Learning for Data Science,MLDS  ,DS5004,3
+Probability and Statistics,PS  ,MT2005,3
+Data Structures - Lab,DS LAB ,CL2001,1
+Software Design and Architecture,SDA  ,SE2004,3
+Software Design and Architecture,SDA  ,SE2002,3
+Software Re-Engineering,SRE  ,SE4001,3
+Final Year Project I,FYP I  ,CS4091,3
+Final Year Project  I,FYP I  ,SE4091,3
+Final Year Project II,FYP II  ,SE4092,3
+Final Year Project  II,FYP II  ,CS4092,3
+Database Systems  Lab,DB LAB  ,CL2005,1
+Object Oriented Programming  Lab,OOP LAB  ,CL1004,1
+Feedback Control System Lab,FCS LAB  ,EL3004,1
+Operating Systems,OS  ,CS2006,3
+Data Science Tools and Techniques,DSTT  ,DS5002,3
+Islamic Studies/Ethics,IS/E  ,SS1007,3
+Applied Thermodynamics,AT  ,ME2002,3
+Digital Logic Design,DLD  ,EE1005,3
+Computer Networks  Lab,CN LAB  ,CL3001,1
+Programming Fundamentals  Lab,PF LAB  ,CL1002,1
+Artificial Intelligence Lab,AI LAB  ,SL2002,1
+Software Construction and Development  Lab,SCD LAB  ,SL3001,1
+Artificial Intelligence Lab,AI LAB ,AL2002,1
+Web Engineering,WE  ,SE3003,3
+Fundamentals of Software Engineering,FSE  ,CS2004,3
+Human Computer Interaction,HCI  ,CS2007,3
+Data Science,DS  ,CS4048,3
+Computer Organization and Assembly Language,COAL  ,EE2003,3
+Feedback Control System,FCS  ,NS1001,3
+Applied Physics,APHY  ,EE3004,3
+Communication and Presentation Skills,CPS  ,SS1008,3
+Power Electronics,PE  ,EE3032,3
+Computer Networks,CN  ,CS3001,3
+Communication and Presentation Skills  Lab,CPS LAB ,SL1008,1
+Advanced Programming,AdvP  ,CS4043,3
+Software Engineering,SE  ,CS3009,3
+Discrete Structures,DS  ,CS1005,3
+Big Data,BD  ,CS6040,3
+Advanced Big Data Analytics,ABDA  ,DS5001,3
+Big Data Analytics,BDA  ,CS4109,3
+Artificial Neural Networks,ANN  ,AI3003,3
+Design and Analysis of Algorithms,DAA  ,CS2009,3
+Entrepreneurship,ENT  ,MG4011,3
+Civics and Community Engagement,CCE  ,SS2043,2
+Operating Systems  Lab,OS LAB  ,CL2006,1
+Fundamentals of Accounting,FA  ,MG2013,3
+Data Structures,DS  ,CS2001,3
+Database Systems,DB  ,CS2005,3
+Advanced Quantum Computing,AQC  ,CS5018,3
+Quantum Computing,QC  ,CS4084,3
+Reinforcement Learning,RL  ,CS3018,3
+Programming Fundamentals,PF  ,CS1002,3
+Artificial Intelligence,AI  ,AI2002,3
+Calculus and Analytical Geometry,CAL ,MT1003,3
+Engineering Economics,EECO  ,MG3008,3
+Final Year Project  II,FYP II  ,EE4092,3
+Sociology,SOC  ,SS2005,2
+Cloud Computing,CC  ,CS4075,3
+Compiler Construction,CCN  ,CS4031,3
+Applied Artificial Intelligence,AAI  ,AI4007,3
+Power Electronics  Lab,PE LAB  ,EL3032,1
+Web Engineering  Lab,WE LAB,SL3003,1

@@ -1,0 +1,83 @@
+Expo 
+Expo LAB 
+SOC  
+PDC  
+IS  
+SMDS  
+SMDS  
+DLD LAB
+COAL LAB  
+LA  
+OR  
+MVC  
+DE  
+OOP  
+AAA  
+AP  
+DIP  
+MIP  
+FCV  
+AML  
+MLDS  
+PS  
+DS LAB 
+SDA  
+SDA  
+SRE  
+FYP I  
+FYP I  
+FYP II  
+FYP II  
+DB LAB  
+OOP LAB  
+FCS LAB  
+OS  
+DSTT  
+IS/E  
+AT  
+DLD  
+CN LAB  
+PF LAB  
+AI LAB  
+SCD LAB  
+AI LAB 
+WE  
+FSE  
+HCI  
+DS  
+COAL  
+FCS  
+APHY  
+CPS  
+PE  
+CN  
+CPS LAB 
+AdvP  
+SE  
+DS  
+BD  
+ABDA  
+BDA  
+ANN  
+DAA  
+ENT  
+CCE  
+OS LAB  
+FA  
+DS  
+DB  
+AQC  
+QC  
+RL  
+PF  
+AI  
+CAL 
+EECO  
+FYP II  
+SOC  
+CC  
+CCN  
+AAI  
+PE LAB  
+WE LAB
+LAB

@@ -1,0 +1,82 @@
+Expository Writing
+Expository Writing - Lab
+Sociology
+Parallel and Distributed Computing Parallel and Distributed Computing
+Information Security
+Statistical and Mathematical Methods for DS
+Statistical and Mathematical Methods for DS
+Digital Logic Design - Lab
+Computer Organization and Assembly Language - Lab
+Linear Algebra
+Operations Research
+Multivariable Calculus
+Differential Equations
+Object Oriented Programming
+Advanced Analysis of Algorithms
+Applied Programming
+Digital Image Processing
+Medical Image Processing
+Fundamentals of Computer Vision
+Applied Machine Learning
+Machine Learning for Data Science
+Probability and Statistics
+Data Structures - Lab
+Software Design and Architecture
+Software Design and Architecture
+Software Re-Engineering
+Final Year Project â€“ I
+Final Year Project â€“ I
+Final Year Project â€“ II
+Final Year Project â€“ II
+Database Systems - Lab
+Object Oriented Programming - Lab
+Feedback Control System - Lab
+Operating Systems
+Data Science Tools and Techniques
+Islamic Studies/Ethics
+Applied Thermodynamics
+Digital Logic Design
+Computer Networks - Lab
+Programming Fundamentals - Lab
+Artificial Intelligence - Lab
+Software Construction and Development - Lab
+Artificial Intelligence - Lab
+Web Engineering
+Fundamentals of Software Engineering
+Human Computer Interaction
+Data Science
+Computer Organization and Assembly Language
+Feedback Control System
+Applied Physics
+Communication and Presentation Skills
+Power Electronics
+Computer Networks
+Communication and Presentation Skills - Lab
+Advanced Programming
+Software Engineering
+Discrete Structures
+Big Data
+Advanced Big Data Analytics
+Big Data Analytics
+Artificial Neural Networks
+Design and Analysis of Algorithms
+Entrepreneurship
+Civics and Community Engagement
+Operating Systems - Lab
+Fundamentals of Accounting
+Data Structures
+Database Systems
+Advanced Quantum Computing
+Quantum Computing
+Reinforcement Learning
+Programming Fundamentals
+Artificial Intelligence
+Calculus and Analytical Geometry
+Engineering Economics
+Final Year Project â€“ II
+Sociology
+Cloud Computing
+Compiler Construction
+Applied Artificial Intelligence
+Power Electronics - Lab
+Web Engineering - Lab
